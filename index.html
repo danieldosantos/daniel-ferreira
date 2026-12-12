@@ -107,6 +107,19 @@ section{padding:76px 0}
 .job p{color:var(--muted);margin:0;font-size:.95rem}
 .stack{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
 .stack .chip{font-size:.9rem;padding:9px 16px}
+.testimonial-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}
+.testimonial-grid .sec-head{margin-bottom:0}
+.quote-card{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--gold2);border-radius:var(--radius);padding:38px;box-shadow:var(--shadow);margin:0}
+.quote-stars{color:var(--gold2);font-size:1.25rem;letter-spacing:.18em;line-height:1}
+.quote-stars b{color:var(--gold);font-size:1rem;letter-spacing:0;margin-right:10px;vertical-align:2px}
+.quote-card blockquote{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:clamp(1.25rem,2.4vw,1.55rem);line-height:1.45;margin:20px 0 14px}
+.quote-project{color:var(--muted);font-size:.95rem;margin:0 0 24px}
+.quote-project strong{color:var(--ink)}
+.quote-author{display:flex;align-items:center;gap:14px;padding-top:22px;border-top:1px solid var(--line)}
+.quote-author .avatar{width:48px;height:48px;border-radius:50%;background:var(--navy);color:#e8d5a8;border:1px solid var(--gold2);display:grid;place-items:center;font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:.95rem;flex:none}
+.quote-author strong{display:block;font-size:1rem}
+.quote-author span{color:var(--muted);font-size:.9rem}
+.quote-card .chips{margin-top:22px}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .step{padding:28px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line)}
 .step .num{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:600;font-size:2.2rem;color:var(--gold2)}
@@ -119,7 +132,9 @@ section{padding:76px 0}
 footer{padding-top:34px;padding-bottom:44px;color:var(--muted);font-size:.9rem;display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between}
 footer a{font-weight:600}
 @media(max-width:900px){
-  .hero-grid,.fp-grid{grid-template-columns:1fr}
+  .hero-grid,.fp-grid,.testimonial-grid{grid-template-columns:1fr}
+  .testimonial-grid{gap:28px}
+  .quote-card{padding:28px 24px}
   .offers,.steps{grid-template-columns:1fr}
   .projects,.timeline{grid-template-columns:1fr}
   .feature-project,.contact{padding:30px 22px}
@@ -330,7 +345,24 @@ footer a{font-weight:600}
   </div>
 </div></section>
 
-<section><div class="wrap">
+<section id="depoimento"><div class="wrap testimonial-grid">
+  <div class="sec-head"><span class="kicker">Depoimento</span>
+    <h2>Quem contratou, recomenda</h2>
+    <p>Avaliação real de um cliente atendido em projeto de infraestrutura — nota máxima, com entrega completa e funcionando.</p>
+  </div>
+  <article class="quote-card">
+    <div class="quote-stars" role="img" aria-label="Avaliação 5,0 de 5 estrelas"><b>5,0</b>★★★★★</div>
+    <blockquote>“Daniel fez um trabalho incrivel! Conseguiu um excelente resultado com o trabalho, me entregou tudo perfeito e funcionando!...”</blockquote>
+    <p class="quote-project">Projeto: <strong>Otimização e Manutenção de Infraestrutura Docker Swarm em Vps com Backup e Monitoramento</strong></p>
+    <div class="quote-author">
+      <span class="avatar" aria-hidden="true">RB</span>
+      <span><strong>Ricardo Braune</strong><span>Cliente · avaliação de há um ano</span></span>
+    </div>
+    <div class="chips"><span class="chip">Docker</span><span class="chip">Linux</span><span class="chip">Scripts &amp; Utilities</span><span class="chip">Google Cloud Platform (GCP)</span><span class="chip">System Analysis</span></div>
+  </article>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
   <div class="sec-head"><span class="kicker">Como funciona</span>
     <h2>Sem compromisso grande logo de cara</h2>
   </div>
